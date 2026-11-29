@@ -1,0 +1,13 @@
+﻿theme;indicateur;valeur;format;source
+Couverture;Trajet moyen depuis le centre le plus proche (min, pondéré par la population);5,89098163600422;min;OSM, Insee Filosofi
+Couverture;Habitants atteints en moins de 20 min (délai d'arrivée estimé);0,868763933097641;pct;OSM, Insee
+Couverture;Population estivale atteinte en moins de 20 min;0,904001404721315;pct;OSM, Insee tourisme
+Couverture;Habitants hors objectif de 20 min;56900,0215268557;nb;OSM, Insee
+Couverture;Habitants dont le 2e centre arrive en moins de 20 min;0,346596013289484;pct;OSM, Insee
+Activité;Interventions totales (2024);39383;nb;DGSCGC
+Activité;Secours d'urgence aux personnes (2024);35927;nb;DGSCGC
+Activité;Secours d'urgence aux personnes projeté en 2040 (démographie seule);42369,9761614845;nb;DGSCGC, Insee Omphale
+Feux de forêt;Feux de forêt recensés 2006-2025;1905;nb;BDIFF
+Feux de forêt;Points de forêt à plus de 20 min d'un centre (routes et pistes);0,0612316922533969;pct;OSM
+Territoire;Centres d'incendie et de secours pris en compte;60;nb;SDIS 40, OSM
+Territoire;Communes prioritaires (très vulnérables et loin des secours);8;nb;Calcul du projet

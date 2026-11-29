@@ -1,0 +1,19 @@
+# Données téléchargées et intermédiaires : elles se reconstruisent avec R/00_tout_executer.R
+data/brut/
+data/prep/
+outputs/journal_execution.txt
+outputs/historique_indicateurs.csv
+
+# RStudio et système
+.Rproj.user/
+.Rhistory
+.RData
+*.Rproj
+.DS_Store
+Thumbs.db
+qgis/*.qgz~
+
+# Fichiers temporaires créés par QGIS quand la base est ouverte
+*.gpkg-wal
+*.gpkg-shm
+*.qgs~

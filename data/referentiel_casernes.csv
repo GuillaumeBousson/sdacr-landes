@@ -1,0 +1,63 @@
+centre;osm_id;cite_par_sdis;actif;remarque
+Mont-de-Marsan;1259470013;oui;oui;Centre de secours principal, implanté à Saint-Avit
+Saint-Perdon;807611240;oui;oui;
+Villeneuve-de-Marsan;807785168;oui;oui;
+Grenade-sur-l'Adour;204803930;oui;oui;
+Roquefort;807595855;oui;oui;Implanté sur la commune d'Arue
+Gabarret;181359573;oui;oui;
+Losse;458544952;oui;oui;
+Hagetmau;11761436952;oui;oui;
+Saint-Sever;807617702;oui;oui;
+Samadet;807637981;oui;oui;
+Geaune;803126878;oui;oui;
+Aire-sur-l'Adour;803126879;oui;oui;
+Labouheyre;477004206;oui;oui;
+Sabres;296901177;oui;oui;
+Brocas;209277086;oui;oui;
+Labrit;804453350;oui;oui;
+Biscarrosse;782725936;oui;oui;
+Parentis-en-Born;807585926;oui;oui;
+Sanguinet;807646208;oui;oui;
+Mimizan;806570171;oui;oui;
+Pontenx-les-Forges;807588386;oui;oui;
+Mézos;804745541;oui;oui;
+Morcenx;806573001;oui;oui;
+Ygos;807788508;oui;oui;
+Rion-des-Landes;807590094;oui;oui;
+Lesperon;804721960;oui;oui;
+Onesse-Laharie;329702607;oui;oui;
+Pissos;1462152221;oui;oui;
+Sore;807634547;oui;oui;
+Luxey;175553653;oui;oui;
+Ychoux;807650003;oui;oui;
+Saint-Julien-en-Born;807604782;oui;oui;
+Lit-et-Mixe;804733215;oui;oui;
+Linxe;804728372;oui;oui;
+Léon;804454827;oui;oui;
+Moliets;806571739;oui;oui;
+Saint-Vincent-de-Tyrosse;807626300;oui;oui;
+Albret;803886227;oui;oui;Albret-Moïsan, implanté à Messanges
+Tosse;807787580;oui;oui;
+Capbreton;803900235;oui;oui;
+Saint-Martin-de-Seignanx;807613668;oui;oui;
+Peyrehorade;807371455;oui;oui;
+Pouillon;807599122;oui;oui;
+Habas;804437421;oui;oui;
+Montfort-en-Chalosse;102614762;oui;oui;
+Pomarez;139663133;oui;oui;
+Amou;139064309;oui;oui;
+Dax;144691959;oui;oui;Centre de secours principal
+Saint-Paul-lès-Dax;65137253;oui;oui;
+Mugron;807370278;oui;oui;
+Souprosse;807640197;oui;oui;
+Tartas;803130869;oui;oui;
+Pontonx-sur-l'Adour;807790549;oui;oui;
+Castets;803902867;oui;oui;
+Magescq;804741445;oui;oui;
+Laluque;115546731;oui;oui;
+Taller;115529856;oui;oui;
+Soustons;761762021;non;oui;Absent de la liste publiée par le SDIS, mais caserne citée par la presse locale en juin 2026
+Saint-Justin;807608640;non;oui;Présent dans OpenStreetMap, absent de la liste publiée par le SDIS : à confirmer
+Lencouacq;482319152;non;oui;Présent dans OpenStreetMap, absent de la liste publiée par le SDIS : à confirmer
+Unité spécialisée de Biscarrosse;601820411;non;non;Unité spécialisée, pas un centre d'incendie et de secours
+Tarnos (point sans nom);12073857673;non;non;Point sans nom dans OSM, probablement une installation industrielle
